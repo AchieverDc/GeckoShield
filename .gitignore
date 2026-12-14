@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Build artifacts
+/target/
+Cargo.lock
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
